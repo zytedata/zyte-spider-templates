@@ -126,6 +126,14 @@ class Addon:
             settings, "SCRAPY_POET_DISCOVER", "zyte_spider_templates.pages"
         )
         _extend_module_list(settings, "SPIDER_MODULES", "zyte_spider_templates.spiders")
+        for package in (
+            "web_poet",
+            "scrapy_poet",
+            "scrapy_zyte_api",
+            "zyte_common_items",
+            "zyte_spider_templates",
+        ):
+            _extend_module_list(settings, "LOG_VERSIONS", package)
 
         _setdefault(
             settings,

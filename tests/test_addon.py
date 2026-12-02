@@ -87,6 +87,13 @@ def _test_setting_changes(initial_settings, expected_settings):
                     "zyte_common_items.items.Product": 0.1,
                 },
                 "DUD_LOAD_RULE_PATHS": RULE_PATHS,
+                "LOG_VERSIONS": [
+                    "web_poet",
+                    "scrapy_poet",
+                    "scrapy_zyte_api",
+                    "zyte_common_items",
+                    "zyte_spider_templates",
+                ],
                 "SCRAPY_POET_DISCOVER": [
                     "zyte_spider_templates.pages",
                 ],
@@ -129,6 +136,13 @@ def test_poet_setting_changes_since_scrapy_2_11_2(initial_settings, expected_set
                     "zyte_common_items.items.Product": 0.1,
                 },
                 "DUD_LOAD_RULE_PATHS": RULE_PATHS,
+                "LOG_VERSIONS": [
+                    "web_poet",
+                    "scrapy_poet",
+                    "scrapy_zyte_api",
+                    "zyte_common_items",
+                    "zyte_spider_templates",
+                ],
                 "SCRAPY_POET_DISCOVER": [
                     "zyte_spider_templates.pages",
                 ],
